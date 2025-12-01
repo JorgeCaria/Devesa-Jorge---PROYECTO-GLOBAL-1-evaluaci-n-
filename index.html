@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/estilos.css">
+    
+    <link rel="icon" href="imagenes_videos/favicon.ico" type="image/x-icon">
+    
+    <title>PFW-Jorge Devesa Caria</title>
+</head>
+<body>
+
+    <!-- 
+
+        IMPORTANTE!!!!!! Hacer clic para reproducir audio
+
+        NOTA este código solo sirve para activar el audio del proyecto.
+        No se usa JavaScript para nada más.
+        Esto se realiza simplemente para añadir más tipos de recursos a la web
+        y mejorar la experiencia de usuario. 
+    -->
+    
+    <script>
+        document.addEventListener("DOMContentLoaded", function() {
+            const audio = document.getElementById("background-audio");
+            audio.play().catch(() => {
+                const activarAudio = () => {
+                    audio.muted = false;
+                    audio.play();
+                    document.removeEventListener("click", activarAudio);
+                    document.removeEventListener("touchstart", activarAudio);
+                };
+            
+                document.addEventListener("click", activarAudio);
+                document.addEventListener("touchstart", activarAudio);
+            });
+        });
+    </script>
+
+    <audio id="background-audio" autoplay loop>
+        <source src="imagenes_videos/videoplayback.m4a" type="audio/mp4">
+    </audio>
+
+
+    <div class="container">
+        
+        <header>
+            <nav>
+                <div class="logo">
+                   <img src="imagenes_videos/logo_parisfashionweek-e1647440787776.png" alt="Logo PFW">
+                </div>
+                <div class="menu-links">
+                    <div class="menu_item">INICIO</div>
+                    <div class="menu_item">NOSOTROS</div>
+                    <div class="menu_item">CONTACTO</div>
+                </div>
+            </nav>
+
+            <div class="hero-content">
+                <h1>PARIS FASHION WEEK</h1>
+            </div>
+
+            <video class="video-fondo" autoplay loop muted playsinline>
+                <source src="imagenes_videos/videoplayback.mp4" type="video/mp4">
+            </video>
+
+        </header>
+
+        <main>
+        <section class="info-section">
+        <div class="img-container">
+            <img src="imagenes_videos/hbz-pfw-wrapup-lead-67d1a30bc901b.gif" alt="Resumen animado de modelos y pasarelas de la Paris Fashion Week">
+        </div>
+        <div class="text-container">
+            <h2>El Epicentro del Estilo</h2>
+            <p>
+                La Paris Fashion Week es, sin duda, el evento más influyente del calendario global de la moda.
+                Durante diez días, París se transforma en el epicentro mundial de la creatividad, el lujo y la innovación, atrayendo a diseñadores,
+                celebridades, compradores y prensa de todas partes del mundo. Aquí es donde se forjan y se presentan las colecciones más esperadas,
+                definiendo las siluetas, los colores y los materiales que dominarán las próximas temporadas. No es solo un desfile; es una manifestación cultural.
+            </p>
+        </div>
+        </section>
+
+        <section class="info-section reverse">
+            <div class="img-container">
+                <img src="imagenes_videos/hbz-milan-ss26-trends-lead-68f2a33e3d023.gif" alt="Animación de tendencias de moda en Milán mostrando colores y diseños innovadores">
+            </div>
+            <div class="text-container">
+                <h2>Tendencias Futuras</h2>
+                <p>
+                    En la PFW, la tradición se encuentra con la vanguardia. Marcas icónicas como Chanel, Dior, Louis Vuitton y Hermès
+                    comparten escenario con talentos emergentes y diseñadores conceptuales que desafían las normas.
+                    Este dinamismo ofrece una mirada excepcionalmente diversa sobre el futuro de la moda, desde la sastrería impecable
+                    hasta propuestas streetwear de alta costura. Las tendencias que vemos aquí no solo visten el cuerpo, sino que reflejan el estado de ánimo global.
+                </p>
+            </div>
+        </section>
+
+        <section class="info-section">
+            <div class="img-container">
+                <img src="imagenes_videos/hbz-paris-ss26-trends-lead-68e95270cb907.gif" alt="Gif mostrando pasarela de la Paris Fashion Week con modelos caminando en alta costura">
+            </div>
+            <div class="text-container">
+                <h2>Experiencia Exclusiva</h2>
+                <p>
+                    Asistir a un desfile en la Paris Fashion Week es una experiencia reservada a una élite. Las pasarelas se montan
+                    en ubicaciones históricas, desde el Museo del Louvre hasta el Grand Palais o espacios efímeros con vistas a la Torre Eiffel. 
+                    Esta atmósfera de lujo y exclusividad garantiza que cada colección sea presentada no solo como ropa, sino como una obra de arte inmersiva. 
+                    Las crónicas de estos eventos alimentan la industria global, marcando la pauta para tiendas, revistas y bloggers de todo el planeta.
+                </p>
+            </div>
+        </section>
+
+
+            <section class="gallery-section">
+    <h2>Colección 2025</h2>
+    <div class="flex-gallery">
+        <div class="gallery-item">
+            <img src="imagenes_videos/red_dress_eiffel_tower.jpg" alt="Vestido rojo junto a la Torre Eiffel">
+        </div>
+        <div class="gallery-item">
+            <img src="imagenes_videos/59aafd6d41d76672469d2e8ff5b2418f13387f5b5d590e395300a81a5ab16708.jpg" alt="Modelo caminando por la pasarela con vestido elegante">
+        </div>
+        <div class="gallery-item">
+            <img src="imagenes_videos/220926123951-paris-fashion-week-ss23-livestream.jpg" alt="Desfile en vivo de la Paris Fashion Week">
+        </div>
+        <div class="gallery-item">
+            <img src="imagenes_videos/hitsandmisses-pfw-spring25-featured1.webp" alt="Modelos mostrando tendencias primavera 2025">
+        </div>
+        <div class="gallery-item">
+            <img src="imagenes_videos/gettyimages-2202868524.jpg" alt="Pasarela de diseñador durante PFW">
+        </div>
+        <div class="gallery-item">
+            <img src="imagenes_videos/W3rCcW5e9ABR5yhtsXXTKU.jpg" alt="Modelo posando con ropa de alta costura">
+        </div>
+        <div class="gallery-item">
+            <img src="imagenes_videos/model-walks-the-runway-during-the-saint-laurent-ready-to-news-photo-1044770928-1538030766.avif" alt="Modelo camina por la pasarela de Saint Laurent">
+        </div>
+        <div class="gallery-item">
+            <img src="imagenes_videos/Paris-Fashion-Week-Virtual.webp" alt="Evento virtual de la Paris Fashion Week">
+        </div>
+        <div class="gallery-item">
+            <img src="imagenes_videos/UWNFM4Y5MFDFHPKRQ7OKK6Z73Y.jpg" alt="Vista general de la pasarela con público">
+        </div>
+    </div>
+</section>
+        </main>
+
+        <footer>
+            <div><p>Contacto</p></div>
+            <div class="footer-iconos">
+                <img src="imagenes_videos/Facebook_logo.png" alt="Facebook">
+                <img src="imagenes_videos/Logo_of_Twitter.svg.png" alt="Twitter">
+            </div>
+        </footer>
+    </div>
+</body>
+</html>
